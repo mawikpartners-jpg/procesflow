@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProcesFLOW AI Automation Website</title>
+    <meta name="description" content="ProcesFLOW - AI automatyzacja w Twojej firmie. Chatboty AI, Voice AI i automatyzacja procesów biznesowych 24/7. Oszczędzaj czas i koszty z naszymi rozwiązaniami AI." />
+    <meta name="keywords" content="AI automatyzacja, chatbot AI, voice AI, automatyzacja biznesowa, ProcesFLOW, sztuczna inteligencja" />
+    <meta name="author" content="ProcesFLOW" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ProcesFLOW - AI automatyzacja w Twojej firmie" />
+    <meta property="og:description" content="Chatboty AI, Voice AI i automatyzacja procesów biznesowych 24/7. Oszczędzaj czas i koszty z naszymi rozwiązaniami AI." />
+    <meta property="og:url" content="https://www.procesflow.pl/" />
+    <meta property="og:image" content="https://www.procesflow.pl/wiktorlogo.png" />
+    <meta property="og:locale" content="pl_PL" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ProcesFLOW - AI automatyzacja w Twojej firmie" />
+    <meta name="twitter:description" content="Chatboty AI, Voice AI i automatyzacja procesów biznesowych 24/7. Oszczędzaj czas i koszty z naszymi rozwiązaniami AI." />
+    <meta name="twitter:image" content="https://www.procesflow.pl/wiktorlogo.png" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.procesflow.pl/" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+      <!-- Voiceflow Chat Widget -->
+  <script type="text/javascript">
+    (function(d, t) {
+        const v = d.createElement(t);
+        const s = d.getElementsByTagName(t)[0];
+
+        v.onload = function() {
+          const sessionData = {
+            language: {
+              primary: navigator.language,
+              all: navigator.languages,
+              userAgent: navigator.userAgent
+            }
+          };
+
+          console.log("➡️ Sending session data to Voiceflow:", sessionData);
+
+          window.voiceflow.chat.load({
+            verify: { projectID: '69187c83297067fba2467884' },
+            url: 'https://general-runtime.voiceflow.com',
+            versionID: 'production',
+            voice: { url: "https://runtime-api.voiceflow.com" },
+            launch: {
+              event: {
+                type: 'launch',
+                payload: sessionData
+              }
+            }
+          }).then(() => {
+            console.log("✅ Voiceflow chat loaded with session data");
+          });
+        };
+
+        v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs";
+        v.type = "text/javascript";
+        s.parentNode.insertBefore(v, s);
+    })(document, 'script');
+  </script>
+  </body>
+</html>

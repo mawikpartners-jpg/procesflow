@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import VirtualAssistant from './components/VirtualAssistant';
@@ -11,6 +11,12 @@ import CTA from './components/CTA';
 import Footer from './components/Footer';
 
 function App() {
+  useEffect(() => {
+    if (window.location.pathname === '/meeting/samuel') {
+      window.location.replace('https://meet.google.com/bne-owxj-znd');
+    }
+  }, []);
+
   return (
     <div className="min-h-screen bg-white">
       <Header />
